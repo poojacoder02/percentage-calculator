@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Percentage Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background: #f4f4f4;
+    }
+    .calculator {
+      background: white;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px 0;
+      width: 100%;
+      font-size: 16px;
+    }
+    #result {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <h2>Percentage Calculator</h2>
+    <label>Part Value:</label>
+    <input type="number" id="part" placeholder="Enter part value">
+    
+    <label>Total Value:</label>
+    <input type="number" id="total" placeholder="Enter total value">
+    
+    <button onclick="calculatePercentage()">Calculate</button>
+    
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function calculatePercentage() {
+      const part = parseFloat(document.getElementById('part').value);
+      const total = parseFloat(document.getElementById('total').value);
+      const resultDiv = document.getElementById('result');
+
+      if (isNaN(part) || isNaN(total) || total === 0) {
+        resultDiv.textContent = "Please enter valid numbers (total must not be zero).";
+        return;
+      }
+
+      const percentage = (part / total) * 100;
+      resultDiv.textContent = `${part} is ${percentage.toFixed(2)}% of ${total}`;
+    }
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Percentage Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background: #f4f4f4;
+    }
+    .calculator {
+      background: white;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px 0;
+      width: 100%;
+      font-size: 16px;
+    }
+    #result {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <h2>Percentage Calculator</h2>
+    <label>Part Value:</label>
+    <input type="number" id="part" placeholder="Enter part value">
+    
+    <label>Total Value:</label>
+    <input type="number" id="total" placeholder="Enter total value">
+    
+    <button onclick="calculatePercentage()">Calculate</button>
+    
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function calculatePercentage() {
+      const part = parseFloat(document.getElementById('part').value);
+      const total = parseFloat(document.getElementById('total').value);
+      const resultDiv = document.getElementById('result');
+
+      if (isNaN(part) || isNaN(total) || total === 0) {
+        resultDiv.textContent = "Please enter valid numbers (total must not be zero).";
+        return;
+      }
+
+      const percentage = (part / total) * 100;
+      resultDiv.textContent = `${part} is ${percentage.toFixed(2)}% of ${total}`;
+    }
+  </script>
+</body>
+</html>
